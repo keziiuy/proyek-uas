@@ -1,0 +1,30 @@
+# Dataset besar (GitHub menolak berkas di atas 100 MB)
+data/*.csv
+data/merged/
+data/full44/
+
+# Hasil Spark yang besar (bisa dibuat ulang dari pipeline).
+# Empat folder hasil kecil (hasil_1 sampai hasil_4) tetap ikut repo untuk notebook.
+data/hasil_spark/nyc311_clean_parquet/
+
+# Berkas unduhan sementara
+*.part
+*.crdownload
+
+# Python dan Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Log dan sementara
+*.log
+*.tmp
+log_spark.txt
+
+# Rahasia
+.env
+
+# Editor dan sistem operasi
+.vscode/
+.DS_Store
+Thumbs.db
