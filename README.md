@@ -18,19 +18,20 @@ Docker Compose · Hadoop 3.4.2 (HDFS, YARN, MapReduce) · Apache Spark 3.5.9 (Py
 ### 3. Struktur Folder
 ```text
 proyek-uas/
-├── data/
-│   ├── nyc311.csv            # dataset (Tidak ada di repo, lihat bagian 6)
-│   └── hasil_spark/          # salinan hasil Parquet dari HDFS untuk visualisasi
+├── .gitattributes
+├── .gitignore
+├── README.md
+├── config                    # konfigurasi Hadoop (variabel lingkungan)
+├── docker-compose.yml        # 6 container: namenode, datanode, resourcemanager, nodemanager, spark-master, spark-worker
+├── visualisasi_nyc311.ipynb
 ├── grafik/                   # 4 gambar hasil visualisasi
 ├── jobs/
 │   ├── analisis_nyc311.py    # pembersihan, 3 analisis, K-Means (PySpark)
 │   ├── mapper.py             # MapReduce (Hadoop Streaming)
 │   └── reducer.py
-├── .gitignore
-├── config                    # konfigurasi Hadoop (variabel lingkungan)
-├── docker-compose.yml        # 6 container: namenode, datanode, resourcemanager, nodemanager, spark-master, spark-worker
-├── README.md
-└── visualisasi_nyc311.ipynb
+└── data/
+    ├── nyc311.csv            # dataset (Tidak ada di repo, lihat bagian 6)
+    └── hasil_spark/          # salinan hasil Parquet dari HDFS untuk visualisasi
 ```
 
 ### 4. Persyaratan
@@ -117,9 +118,9 @@ Dataset tidak disertakan di repositori karena ukurannya. Cara membuatnya:
 | `port is already allocated` | Ubah angka kiri port, misalnya `"19870:9870"` |
 
 ### 8. Anggota Kelompok (Kelompok [5], Kelas [2023])
-| Nama | NIM | 
-|---|---|---|
+| Nama | NIM |
+|---|---|
 | [Erma Shafira Zulfianti] | [23031554012] |
-| [Citra Ardhia Intan Nurhapsari] | [23031554129] | 
+| [Citra Ardhia Intan Nurhapsari] | [23031554129] |
 | [Al-Zahra Mayluna] | [23031554075] |
 | [Kezia Joice Cicilia Sibarani] | [23031554191] |
